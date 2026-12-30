@@ -1,0 +1,6 @@
+{
+  "name": "Realar Living Solutions",
+  "description": "Luxury architectural real estate showcase, modern residences, curated amenities, property advisory team, and editorial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
